@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "435753887156",
+    "project_id": "week11-e9438",
+    "storage_bucket": "week11-e9438.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:435753887156:android:bce503c6f2afa4b3b93ee1",
+        "android_client_info": {
+          "package_name": "msku.ceng.madlab.week11"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-Dm4VteFE6Csj-Iv0RvL9LDswwtAfVsE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
